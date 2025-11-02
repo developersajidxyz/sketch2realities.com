@@ -1,0 +1,99 @@
+#Scroll-to-top-button {
+    display: inline-block;
+    background-color: #FF9800;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    border-radius: 4px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    transition: background-color .3s, 
+      opacity .5s, visibility .5s;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1000;
+    filter: drop-shadow(5px 5px 5px #00000045);
+  }
+  #Scroll-to-top-button::after {
+    content: "\f077";
+    font-family: FontAwesome;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 2em;
+    line-height: 50px;
+    color: #fff;
+  }
+  #Scroll-to-top-button:hover {
+    cursor: pointer;
+    background-color: #333;
+  }
+  #Scroll-to-top-button:active {
+    background-color: #555;
+  }
+  #Scroll-to-top-button.show {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  /* Styles for the content section */
+  
+  .content {
+    width: 77%;
+    margin: 50px auto;
+    font-family: 'Merriweather', serif;
+    font-size: 17px;
+    color: #6c767a;
+    line-height: 1.9;
+  }
+  @media (min-width: 500px) {
+    .content {
+      width: 43%;
+    }
+    #Scroll-to-top-button {
+      margin: 30px;
+    }
+  }
+  .content h1 {
+    margin-bottom: -10px;
+    color: #03a9f4;
+    line-height: 1.5;
+  }
+  .content h3 {
+    font-style: italic;
+    color: #96a2a7;
+  }
+
+
+
+/* Transparent Header  */
+
+
+/* Navbar hover animation */
+/* navbar-collapse ul li:hover {
+  color: #fff;
+}
+navbar-collapse ul li:before {
+  content: "";
+  position: absolute;
+  inset: calc(100% - 3px) 0 0 0; 
+  background: #ce4f20; 
+  scale: 0 1;
+  transition: .3s, translate 0s .3s;
+}
+navbar-collapse ul:hover li:before {
+  scale: 1;
+}
+navbar-collapse ul li:hover:before {
+  translate: 0;
+  transition: .3s;
+}
+navbar-collapse ul:hover li:has(~ li:hover):before {
+  translate: 100% 0;
+  transition: .2s .2s,scale 0s .4s;
+}
+navbar-collapse ul:hover li:hover ~ li:before {
+  translate: -100% 0;
+  transition: .2s .2s,scale 0s .4s;
+} */
+  
